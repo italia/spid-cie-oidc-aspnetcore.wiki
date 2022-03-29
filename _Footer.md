@@ -1,1 +1,0 @@
-SPID/CIE OIDC Federation SDK for AspNetCore
